@@ -1,0 +1,7 @@
+cat > ~/doramaflix/flutter_launcher_icons.yaml << 'EOF'
+flutter_launcher_icons:
+  ios: true
+  image_path: "assets/icon.png"
+  remove_alpha_ios: true
+  background_color: "#000000"
+EOF
